@@ -18,7 +18,7 @@ HTML, CSS, JavaScript, Node.js, Express, Socket.IO and JSON file storage. Hosted
 Install Node.js 20 or later, then run:
 ```sh
 git clone https://github.com/1jt23cs138-bit/cricket-auction-portfolio.git
-cd cricket-auction
+cd cricket-auction-portfolio
 npm install
 npm start
 ```
