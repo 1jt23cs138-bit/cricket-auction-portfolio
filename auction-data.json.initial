@@ -1,0 +1,391 @@
+{
+  "version": 2,
+  "teams": [
+    {
+      "name": "Team A",
+      "budget": 20000,
+      "spent": 0,
+      "players": []
+    },
+    {
+      "name": "Team B",
+      "budget": 20000,
+      "spent": 0,
+      "players": []
+    },
+    {
+      "name": "Team C",
+      "budget": 20000,
+      "spent": 0,
+      "players": []
+    },
+    {
+      "name": "Team D",
+      "budget": 20000,
+      "spent": 0,
+      "players": []
+    },
+    {
+      "name": "Team E",
+      "budget": 20000,
+      "spent": 0,
+      "players": []
+    }
+  ],
+  "players": [
+    {
+      "id": 1,
+      "name": "Demo Player 1",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 2,
+      "name": "Demo Player 2",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 3,
+      "name": "Demo Player 3",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 4,
+      "name": "Demo Player 4",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 5,
+      "name": "Demo Player 5",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 6,
+      "name": "Demo Player 6",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 7,
+      "name": "Demo Player 7",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 8,
+      "name": "Demo Player 8",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 9,
+      "name": "Demo Player 9",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 10,
+      "name": "Demo Player 10",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 11,
+      "name": "Demo Player 11",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 12,
+      "name": "Demo Player 12",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 13,
+      "name": "Demo Player 13",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 14,
+      "name": "Demo Player 14",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 15,
+      "name": "Demo Player 15",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 16,
+      "name": "Demo Player 16",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 17,
+      "name": "Demo Player 17",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 18,
+      "name": "Demo Player 18",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 19,
+      "name": "Demo Player 19",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 20,
+      "name": "Demo Player 20",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 21,
+      "name": "Demo Player 21",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 22,
+      "name": "Demo Player 22",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 23,
+      "name": "Demo Player 23",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 24,
+      "name": "Demo Player 24",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 25,
+      "name": "Demo Player 25",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 26,
+      "name": "Demo Player 26",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 27,
+      "name": "Demo Player 27",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 28,
+      "name": "Demo Player 28",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 29,
+      "name": "Demo Player 29",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 30,
+      "name": "Demo Player 30",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 31,
+      "name": "Demo Player 31",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 32,
+      "name": "Demo Player 32",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 33,
+      "name": "Demo Player 33",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 34,
+      "name": "Demo Player 34",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 35,
+      "name": "Demo Player 35",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 36,
+      "name": "Demo Player 36",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 37,
+      "name": "Demo Player 37",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 38,
+      "name": "Demo Player 38",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 39,
+      "name": "Demo Player 39",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 40,
+      "name": "Demo Player 40",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 41,
+      "name": "Demo Player 41",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 42,
+      "name": "Demo Player 42",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 43,
+      "name": "Demo Player 43",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 44,
+      "name": "Demo Player 44",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 45,
+      "name": "Demo Player 45",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 46,
+      "name": "Demo Player 46",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 47,
+      "name": "Demo Player 47",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 48,
+      "name": "Demo Player 48",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 49,
+      "name": "Demo Player 49",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    },
+    {
+      "id": 50,
+      "name": "Demo Player 50",
+      "status": "pending",
+      "team": null,
+      "amount": 0
+    }
+  ],
+  "current": 0,
+  "liveBid": 200,
+  "liveBidTeam": null,
+  "history": []
+}
